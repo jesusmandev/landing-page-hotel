@@ -1,0 +1,1861 @@
+<!doctype html>
+<html lang="es" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Thalassa | Luxury Boutique Hotel & Spa</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <!-- FontAwesome para Iconos -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body
+    class="bg-thalassa-cream text-thalassa-dark font-sans overflow-x-hidden"
+  >
+    <!-- Header / Navegación -->
+    <header
+      class="fixed w-full z-50 transition-all duration-300 bg-transparent"
+      id="main-header"
+    >
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div
+          class="flex items-center justify-between h-24 transition-all duration-300"
+          id="header-container"
+        >
+          <!-- Logotipo -->
+          <div class="flex-shrink-0 flex items-center">
+            <a href="#inicio" class="flex items-center space-x-3 group">
+              <svg
+                class="h-10 w-10 text-thalassa-sand group-hover:rotate-12 transition-transform duration-500"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.25"
+              >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  d="M2.25 12c0-5.385 4.365-9.75 9.75-9.75s9.75 4.365 9.75 9.75-4.365 9.75-9.75 9.75S2.25 17.385 2.25 12zm14.024-.997a4.962 4.962 0 01.018.847c0 2.502-1.921 4.53-4.29 4.53s-4.29-2.028-4.29-4.53c0-.286.025-.567.072-.84m8.49 0a3.39 3.39 0 00-.785-.165m-.018-.847c0-1.85-1.554-3.35-3.473-3.35s-3.473 1.5-3.473 3.35c0 .285.034.562.1.826m6.74-.826a3.39 3.39 0 01-.1.826"
+                />
+              </svg>
+              <span
+                class="font-serif text-2xl font-semibold tracking-[0.2em] text-white transition-colors group-hover:text-thalassa-sand"
+                >THALASSA</span
+              >
+            </a>
+          </div>
+
+          <!-- Menú Desktop -->
+          <nav class="hidden lg:flex space-x-8 items-center">
+            <a
+              href="#inicio"
+              class="text-white/90 hover:text-thalassa-sand px-3 py-2 text-xs font-semibold tracking-widest transition-colors"
+              >INICIO</a
+            >
+            <a
+              href="#filosofia"
+              class="text-white/90 hover:text-thalassa-sand px-3 py-2 text-xs font-semibold tracking-widest transition-colors"
+              >FILOSOFÍA</a
+            >
+            <a
+              href="#habitaciones"
+              class="text-white/90 hover:text-thalassa-sand px-3 py-2 text-xs font-semibold tracking-widest transition-colors"
+              >HABITACIONES</a
+            >
+            <a
+              href="#servicios"
+              class="text-white/90 hover:text-thalassa-sand px-3 py-2 text-xs font-semibold tracking-widest transition-colors"
+              >SERVICIOS</a
+            >
+            <a
+              href="#spa"
+              class="text-white/90 hover:text-thalassa-sand px-3 py-2 text-xs font-semibold tracking-widest transition-colors"
+              >SPA & WELLNESS</a
+            >
+            <a
+              href="#galeria"
+              class="text-white/90 hover:text-thalassa-sand px-3 py-2 text-xs font-semibold tracking-widest transition-colors"
+              >GALERÍA</a
+            >
+            <a
+              href="#contacto"
+              class="text-white/90 hover:text-thalassa-sand px-3 py-2 text-xs font-semibold tracking-widest transition-colors"
+              >CONTACTO</a
+            >
+            <button
+              onclick="openBookingModal()"
+              class="bg-thalassa-sand hover:bg-white text-thalassa-dark font-bold px-6 py-3 rounded-md text-xs tracking-widest transition-all duration-300 hover:shadow-xl hover:shadow-thalassa-sand/10"
+            >
+              RESERVAR
+            </button>
+          </nav>
+
+          <!-- Botón Menú Móvil -->
+          <div class="flex lg:hidden">
+            <button
+              id="mobile-menu-btn"
+              type="button"
+              class="text-white hover:text-thalassa-sand focus:outline-none p-2"
+              aria-label="Abrir menú"
+            >
+              <svg
+                class="h-6 w-6"
+                fill="none"
+                viewBox="0 0 24 24"
+                stroke="currentColor"
+              >
+                <path
+                  id="menu-icon"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  d="M4 6h16M4 12h16M4 18h16"
+                />
+              </svg>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Menú Móvil Desplegable -->
+      <div
+        id="mobile-menu"
+        class="hidden lg:hidden bg-thalassa-dark/95 backdrop-blur-lg border-b border-white/10 transition-all duration-300"
+      >
+        <div class="px-4 pt-2 pb-6 space-y-2">
+          <a
+            href="#inicio"
+            class="block text-white hover:text-thalassa-sand py-3 border-b border-white/5 text-sm font-medium tracking-wider"
+            >INICIO</a
+          >
+          <a
+            href="#filosofia"
+            class="block text-white hover:text-thalassa-sand py-3 border-b border-white/5 text-sm font-medium tracking-wider"
+            >FILOSOFÍA</a
+          >
+          <a
+            href="#habitaciones"
+            class="block text-white hover:text-thalassa-sand py-3 border-b border-white/5 text-sm font-medium tracking-wider"
+            >HABITACIONES</a
+          >
+          <a
+            href="#servicios"
+            class="block text-white hover:text-thalassa-sand py-3 border-b border-white/5 text-sm font-medium tracking-wider"
+            >SERVICIOS</a
+          >
+          <a
+            href="#spa"
+            class="block text-white hover:text-thalassa-sand py-3 border-b border-white/5 text-sm font-medium tracking-wider"
+            >SPA & WELLNESS</a
+          >
+          <a
+            href="#galeria"
+            class="block text-white hover:text-thalassa-sand py-3 border-b border-white/5 text-sm font-medium tracking-wider"
+            >GALERÍA</a
+          >
+          <a
+            href="#contacto"
+            class="block text-white hover:text-thalassa-sand py-3 border-b border-white/5 text-sm font-medium tracking-wider"
+            >CONTACTO</a
+          >
+          <div class="pt-4">
+            <button
+              onclick="openBookingModal()"
+              class="w-full bg-thalassa-sand text-thalassa-dark font-bold py-3.5 rounded-md text-sm tracking-widest"
+            >
+              RESERVAR AHORA
+            </button>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section
+      id="inicio"
+      class="hero-bg h-screen flex items-center justify-center relative"
+    >
+      <div
+        class="absolute inset-0 bg-gradient-to-t from-thalassa-dark via-transparent to-transparent opacity-90"
+      ></div>
+
+      <div class="relative z-10 text-center px-4 max-w-5xl mx-auto mt-16">
+        <span
+          class="text-thalassa-sand tracking-[0.4em] text-xs sm:text-sm font-bold uppercase block mb-4"
+          >MOMENTOS EXCLUSIVOS DE MAR</span
+        >
+        <h1
+          class="font-serif text-4xl sm:text-6xl md:text-8xl text-white font-light leading-tight tracking-wide mb-6"
+        >
+          El Santuario de la <br />
+          <span class="italic font-normal text-thalassa-sand"
+            >Serenidad Azul</span
+          >
+        </h1>
+        <p
+          class="text-gray-300 text-sm sm:text-base md:text-lg max-w-2xl mx-auto mb-10 font-light leading-relaxed"
+        >
+          Descubra Thalassa, un refugio boutique mediterráneo esculpido frente
+          al mar. Diseñado para almas que anhelan privacidad absoluta y
+          rejuvenecimiento de lujo.
+        </p>
+        <div
+          class="flex flex-col sm:flex-row items-center justify-center gap-4"
+        >
+          <a
+            href="#habitaciones"
+            class="w-full sm:w-auto bg-thalassa-sand hover:bg-white text-thalassa-dark font-bold px-8 py-4 rounded-md text-xs tracking-widest transition-all duration-300 hover:shadow-2xl hover:shadow-thalassa-sand/25"
+          >
+            DESCUBRIR LAS SUITES
+          </a>
+          <a
+            href="#spa"
+            class="w-full sm:w-auto border border-white/30 hover:border-white hover:bg-white/5 text-white font-semibold px-8 py-4 rounded-md text-xs tracking-widest transition-all duration-300"
+          >
+            SPA & BIENESTAR
+          </a>
+        </div>
+      </div>
+
+      <!-- Barra de Disponibilidad Rápida (Ajustada con sombras y posición para no tapar) -->
+      <div
+        class="absolute bottom-0 left-0 w-full px-4 sm:px-6 lg:px-8 translate-y-1/2 z-20"
+      >
+        <div
+          class="max-w-6xl mx-auto bg-white rounded-xl shadow-2xl p-6 md:p-8 border border-gray-100 text-thalassa-dark"
+        >
+          <form
+            onsubmit="handleQuickSearch(event)"
+            class="grid grid-cols-1 md:grid-cols-4 gap-6 items-end"
+          >
+            <div>
+              <label
+                class="block text-xs font-bold uppercase tracking-wider text-thalassa-navy/60 mb-2"
+                >Fecha de Entrada</label
+              >
+              <input
+                id="quick-checkin"
+                type="date"
+                required
+                class="w-full bg-thalassa-ice border border-gray-200 rounded-md p-3 text-sm focus:outline-none focus:border-thalassa-sand"
+              />
+            </div>
+            <div>
+              <label
+                class="block text-xs font-bold uppercase tracking-wider text-thalassa-navy/60 mb-2"
+                >Fecha de Salida</label
+              >
+              <input
+                id="quick-checkout"
+                type="date"
+                required
+                class="w-full bg-thalassa-ice border border-gray-200 rounded-md p-3 text-sm focus:outline-none focus:border-thalassa-sand"
+              />
+            </div>
+            <div>
+              <label
+                class="block text-xs font-bold uppercase tracking-wider text-thalassa-navy/60 mb-2"
+                >Huéspedes</label
+              >
+              <select
+                id="quick-guests"
+                class="w-full bg-thalassa-ice border border-gray-200 rounded-md p-3 text-sm focus:outline-none focus:border-thalassa-sand"
+              >
+                <option value="1">1 Persona</option>
+                <option value="2" selected>2 Personas</option>
+                <option value="3">3 Personas</option>
+                <option value="4">4 Personas</option>
+              </select>
+            </div>
+            <div>
+              <button
+                type="submit"
+                class="w-full bg-thalassa-navy hover:bg-thalassa-sand hover:text-thalassa-dark text-white font-bold py-3.5 px-4 rounded-md text-xs tracking-widest transition-all duration-300 uppercase shadow-lg"
+              >
+                Verificar Disponibilidad
+              </button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- Introducción / Filosofía (Ajustado el pt para dar espacio a la barra de disponibilidad) -->
+    <section id="filosofia" class="pt-48 pb-24 px-4 max-w-7xl mx-auto">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-16 items-center">
+        <div class="lg:col-span-5 space-y-6">
+          <span
+            class="text-thalassa-sand tracking-widest text-xs font-bold uppercase block"
+            >FILOSOFÍA THALASSA</span
+          >
+          <h2
+            class="font-serif text-3xl sm:text-4xl md:text-5xl font-light text-thalassa-navy leading-tight"
+          >
+            La calma líquida como inspiración de vida
+          </h2>
+          <p class="text-thalassa-slate font-light leading-relaxed">
+            Nacido del susurro del mar, **Thalassa** representa el arte supremo
+            de la desconexión. Hemos creado un concepto arquitectónico que
+            dialoga íntimamente con el agua, donde el viento marino fluye de
+            manera natural por los amplios ventanales y terrazas de piedra
+            local.
+          </p>
+          <p class="text-thalassa-slate font-light leading-relaxed">
+            Disfrute de un entorno curado minuciosamente donde el silencio, la
+            brisa pura y el lujo sutil sustituyen los excesos. Cada detalle,
+            desde la lencería de lino orgánico hasta los aceites de oliva de
+            cosecha propia, ha sido seleccionado pensando en su descanso
+            trascendental.
+          </p>
+          <div class="pt-4">
+            <a
+              href="#contacto"
+              class="text-thalassa-sand hover:text-thalassa-dark font-bold text-sm tracking-wider inline-flex items-center group transition-colors"
+            >
+              Descubrir nuestra ubicación
+              <svg
+                class="h-4 w-4 ml-2 group-hover:translate-x-1.5 transition-transform"
+                fill="none"
+                viewBox="0 0 24 24"
+                stroke="currentColor"
+              >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  d="M14 5l7 7m0 0l-7 7m7-7H3"
+                />
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="lg:col-span-7 grid grid-cols-12 gap-4">
+          <div
+            class="col-span-8 overflow-hidden rounded-xl shadow-lg hover:shadow-xl transition-all duration-500"
+          >
+            <img
+              src="picture/pool.png"
+              alt="[Piscina infinita que se funde con el mar mediterráneo]"
+              class="w-full h-80 object-cover hover:scale-105 transition-transform duration-700"
+            />
+          </div>
+          <div
+            class="col-span-4 overflow-hidden rounded-xl shadow-lg hover:shadow-xl transition-all duration-500 self-end"
+          >
+            <img
+              src="picture/breakfast.png"
+              alt="[Desayuno de lujo servido en terraza frente al mar]"
+              class="w-full h-48 object-cover hover:scale-105 transition-transform duration-700"
+            />
+          </div>
+          <div
+            class="col-span-4 overflow-hidden rounded-xl shadow-lg hover:shadow-xl transition-all duration-500"
+          >
+            <img
+              src="picture/lounge.png"
+              alt="[Lounge minimalista con muebles de madera clara y lino]"
+              class="w-full h-48 object-cover hover:scale-105 transition-transform duration-700"
+            />
+          </div>
+          <div
+            class="col-span-8 overflow-hidden rounded-xl shadow-lg hover:shadow-xl transition-all duration-500"
+          >
+            <img
+              src="picture/architecture.png"
+              alt="[Arquitectura mediterránea blanca y azul de Thalassa]"
+              class="w-full h-48 object-cover hover:scale-105 transition-transform duration-700"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Habitaciones y Suites (Ajustado el diseño más limpio y sin solapamiento) -->
+    <section
+      id="habitaciones"
+      class="bg-thalassa-ice py-28 border-y border-gray-100"
+    >
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-2xl mx-auto mb-16">
+          <span
+            class="text-thalassa-sand tracking-widest text-xs font-bold uppercase block mb-3"
+            >CONCEPTO RESIDENCIAL</span
+          >
+          <h2
+            class="font-serif text-3xl sm:text-4xl md:text-5xl font-light text-thalassa-navy mb-4"
+          >
+            Suites Frente al Océano
+          </h2>
+          <div class="h-[1px] w-16 bg-thalassa-sand mx-auto mb-6"></div>
+          <p class="text-thalassa-slate font-light">
+            Espacios creados con tonos de mar y arena que calman los sentidos.
+            Filtre las opciones para descubrir su refugio perfecto.
+          </p>
+        </div>
+
+        <!-- Filtros de Suites (Nueva funcionalidad interactiva) -->
+        <div class="flex flex-wrap justify-center gap-2 mb-12">
+          <button
+            onclick="filterSuites('all')"
+            id="btn-suite-all"
+            class="suite-filter-btn px-5 py-2 rounded-md text-xs font-semibold uppercase tracking-wider bg-thalassa-navy text-white transition-all duration-300"
+          >
+            Todas las Suites
+          </button>
+          <button
+            onclick="filterSuites('vista-mar')"
+            id="btn-suite-vista"
+            class="suite-filter-btn px-5 py-2 rounded-md text-xs font-semibold uppercase tracking-wider bg-white text-thalassa-slate border border-gray-100 hover:bg-thalassa-navy hover:text-white transition-all duration-300"
+          >
+            Con Alberca Privada
+          </button>
+          <button
+            onclick="filterSuites('premium')"
+            id="btn-suite-premium"
+            class="suite-filter-btn px-5 py-2 rounded-md text-xs font-semibold uppercase tracking-wider bg-white text-thalassa-slate border border-gray-100 hover:bg-thalassa-navy hover:text-white transition-all duration-300"
+          >
+            Gama Premium
+          </button>
+        </div>
+
+        <!-- Grid de habitaciones -->
+        <div
+          class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8"
+          id="suites-container"
+        >
+          <!-- Suite 1 -->
+          <div
+            class="suite-card bg-white rounded-xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-500 flex flex-col justify-between h-full"
+            data-features="vista-mar"
+          >
+            <div class="relative overflow-hidden aspect-[4/3]">
+              <img
+                src="picture/room_luxury.png"
+                alt="[Habitación de lujo con tonos azules y vista al mediterráneo]"
+                class="w-full h-full object-cover hover:scale-105 transition-transform duration-750"
+              />
+              <span
+                class="absolute top-4 right-4 bg-thalassa-navy/90 backdrop-blur-md text-thalassa-sand text-xs font-semibold px-4 py-2 rounded-md uppercase tracking-wider"
+                >$190 / Noche</span
+              >
+            </div>
+            <div class="p-8 flex-grow flex flex-col justify-between">
+              <div>
+                <div class="flex items-center justify-between mb-3">
+                  <h3 class="font-serif text-2xl font-light text-thalassa-navy">
+                    Azure Suite Standard
+                  </h3>
+                  <span
+                    class="text-xs bg-teal-50 text-teal-700 font-medium px-2 py-1 rounded"
+                    >Alberca</span
+                  >
+                </div>
+                <p
+                  class="text-thalassa-slate text-sm font-light mb-6 leading-relaxed"
+                >
+                  Un santuario diáfano con terraza privada y acceso directo a
+                  los jardines de agua del resort. Perfecta para momentos
+                  íntimos de relajación.
+                </p>
+                <div
+                  class="grid grid-cols-2 gap-y-3 gap-x-2 border-t border-gray-100 pt-4 mb-6"
+                >
+                  <div class="flex items-center text-xs text-thalassa-slate">
+                    <i class="fa-solid fa-expand text-thalassa-sand w-5"></i> 52
+                    m² interiores
+                  </div>
+                  <div class="flex items-center text-xs text-thalassa-slate">
+                    <i class="fa-solid fa-water text-thalassa-sand w-5"></i>
+                    Terraza jardín
+                  </div>
+                  <div class="flex items-center text-xs text-thalassa-slate">
+                    <i
+                      class="fa-solid fa-cloud-moon text-thalassa-sand w-5"
+                    ></i>
+                    Cama de Lino
+                  </div>
+                  <div class="flex items-center text-xs text-thalassa-slate">
+                    <i class="fa-solid fa-wifi text-thalassa-sand w-5"></i>
+                    Conectividad ultra
+                  </div>
+                </div>
+              </div>
+              <button
+                onclick="openBookingModal('Deluxe Superior')"
+                class="w-full bg-thalassa-navy hover:bg-thalassa-sand text-white hover:text-thalassa-dark font-semibold py-3 px-4 rounded-md text-xs tracking-widest transition-all duration-300"
+              >
+                RESERVAR ESTANCIA
+              </button>
+            </div>
+          </div>
+
+          <!-- Suite 2 -->
+          <div
+            class="suite-card bg-white rounded-xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-500 flex flex-col justify-between h-full"
+            data-features="premium"
+          >
+            <div class="relative overflow-hidden aspect-[4/3]">
+              <img
+                src="picture/suite_presidential.png"
+                alt="[Suite presidencial elegante con baño abierto de piedra]"
+                class="w-full h-full object-cover hover:scale-105 transition-transform duration-750"
+              />
+              <span
+                class="absolute top-4 right-4 bg-thalassa-navy/90 backdrop-blur-md text-thalassa-sand text-xs font-semibold px-4 py-2 rounded-md uppercase tracking-wider"
+                >$310 / Noche</span
+              >
+            </div>
+            <div class="p-8 flex-grow flex flex-col justify-between">
+              <div>
+                <div class="flex items-center justify-between mb-3">
+                  <h3 class="font-serif text-2xl font-light text-thalassa-navy">
+                    Thalassa Master Suite
+                  </h3>
+                  <span
+                    class="text-xs bg-purple-50 text-purple-700 font-medium px-2 py-1 rounded"
+                    >Premium</span
+                  >
+                </div>
+                <p
+                  class="text-thalassa-slate text-sm font-light mb-6 leading-relaxed"
+                >
+                  Suite majestuosa en los niveles superiores. Ofrece una vista
+                  cenital ininterrumpida al golfo, bar privado, bañera de mármol
+                  y lounge independiente.
+                </p>
+                <div
+                  class="grid grid-cols-2 gap-y-3 gap-x-2 border-t border-gray-100 pt-4 mb-6"
+                >
+                  <div class="flex items-center text-xs text-thalassa-slate">
+                    <i class="fa-solid fa-expand text-thalassa-sand w-5"></i> 88
+                    m² interiores
+                  </div>
+                  <div class="flex items-center text-xs text-thalassa-slate">
+                    <i class="fa-solid fa-couch text-thalassa-sand w-5"></i>
+                    Salón Privado
+                  </div>
+                  <div class="flex items-center text-xs text-thalassa-slate">
+                    <i
+                      class="fa-solid fa-glass-fancy text-thalassa-sand w-5"
+                    ></i>
+                    Cava Seleccionada
+                  </div>
+                  <div class="flex items-center text-xs text-thalassa-slate">
+                    <i class="fa-solid fa-eye text-thalassa-sand w-5"></i> Vista
+                    180° Mar
+                  </div>
+                </div>
+              </div>
+              <button
+                onclick="openBookingModal('Grand Suite Real')"
+                class="w-full bg-thalassa-navy hover:bg-thalassa-sand text-white hover:text-thalassa-dark font-semibold py-3 px-4 rounded-md text-xs tracking-widest transition-all duration-300"
+              >
+                RESERVAR ESTANCIA
+              </button>
+            </div>
+          </div>
+
+          <!-- Suite 3 -->
+          <div
+            class="suite-card bg-white rounded-xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-500 flex flex-col justify-between h-full"
+            data-features="vista-mar premium"
+          >
+            <div class="relative overflow-hidden aspect-[4/3]">
+              <img
+                src="picture/pool.png"
+                alt="[Villa flotante sobre pilotes en aguas cristalinas turquesas]"
+                class="w-full h-full object-cover hover:scale-105 transition-transform duration-750"
+              />
+              <span
+                class="absolute top-4 right-4 bg-thalassa-navy/90 backdrop-blur-md text-thalassa-sand text-xs font-semibold px-4 py-2 rounded-md uppercase tracking-wider"
+                >$490 / Noche</span
+              >
+            </div>
+            <div class="p-8 flex-grow flex flex-col justify-between">
+              <div>
+                <div class="flex items-center justify-between mb-3">
+                  <h3 class="font-serif text-2xl font-light text-thalassa-navy">
+                    Ocean Overwater Villa
+                  </h3>
+                  <span
+                    class="text-xs bg-emerald-50 text-emerald-700 font-medium px-2 py-1 rounded"
+                    >Residencia</span
+                  >
+                </div>
+                <p
+                  class="text-thalassa-slate text-sm font-light mb-6 leading-relaxed"
+                >
+                  Suspendida sobre las olas calmas con una infinity pool privada
+                  de agua de mar. Ofrece la desconexión total y un servicio de
+                  conserje personalizado 24 horas.
+                </p>
+                <div
+                  class="grid grid-cols-2 gap-y-3 gap-x-2 border-t border-gray-100 pt-4 mb-6"
+                >
+                  <div class="flex items-center text-xs text-thalassa-slate">
+                    <i class="fa-solid fa-expand text-thalassa-sand w-5"></i>
+                    135 m² interiores
+                  </div>
+                  <div class="flex items-center text-xs text-thalassa-slate">
+                    <i
+                      class="fa-solid fa-swimming-pool text-thalassa-sand w-5"
+                    ></i>
+                    Alberca Infinita
+                  </div>
+                  <div class="flex items-center text-xs text-thalassa-slate">
+                    <i
+                      class="fa-solid fa-user-shield text-thalassa-sand w-5"
+                    ></i>
+                    Conserje Privado
+                  </div>
+                  <div class="flex items-center text-xs text-thalassa-slate">
+                    <i class="fa-solid fa-anchor text-thalassa-sand w-5"></i>
+                    Deck de Mar
+                  </div>
+                </div>
+              </div>
+              <button
+                onclick="openBookingModal('Villa Imperial')"
+                class="w-full bg-thalassa-navy hover:bg-thalassa-sand text-white hover:text-thalassa-dark font-semibold py-3 px-4 rounded-md text-xs tracking-widest transition-all duration-300"
+              >
+                RESERVAR ESTANCIA
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Servicios Exclusivos (Espacios y jerarquías limpias) -->
+    <section id="servicios" class="py-28 px-4 max-w-7xl mx-auto">
+      <div class="text-center max-w-2xl mx-auto mb-16">
+        <span
+          class="text-thalassa-sand tracking-widest text-xs font-bold uppercase block mb-3"
+          >LA DIFERENCIA THALASSA</span
+        >
+        <h2
+          class="font-serif text-3xl sm:text-4xl md:text-5xl font-light text-thalassa-navy mb-4"
+        >
+          Experiencias Hechas a Medida
+        </h2>
+        <div class="h-[1px] w-16 bg-thalassa-sand mx-auto mb-6"></div>
+        <p class="text-thalassa-slate font-light">
+          Brindamos servicios meticulosamente orquestados para que cada día se
+          desenvuelva de forma fluida y placentera.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+        <!-- Servicio 1 -->
+        <div
+          class="bg-white p-8 rounded-xl shadow-md hover:shadow-2xl transition-all duration-300 hover:-translate-y-1 group"
+        >
+          <div
+            class="h-12 w-12 rounded-lg bg-thalassa-ice text-thalassa-navy flex items-center justify-center mb-6 group-hover:bg-thalassa-navy group-hover:text-white transition-colors duration-300"
+          >
+            <svg
+              class="h-6 w-6"
+              fill="none"
+              viewBox="0 0 24 24"
+              stroke="currentColor"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="1.2"
+                d="M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z"
+              />
+            </svg>
+          </div>
+          <h3 class="font-serif text-xl font-medium text-thalassa-navy mb-3">
+            Noches Bajo la Vía Láctea
+          </h3>
+          <p class="text-thalassa-slate text-sm font-light leading-relaxed">
+            Disfrute de observación estelar en nuestro mirador de acantilado
+            equipado con telescopios y mantas térmicas de alpaca.
+          </p>
+        </div>
+
+        <!-- Servicio 2 -->
+        <div
+          class="bg-white p-8 rounded-xl shadow-md hover:shadow-2xl transition-all duration-300 hover:-translate-y-1 group"
+        >
+          <div
+            class="h-12 w-12 rounded-lg bg-thalassa-ice text-thalassa-navy flex items-center justify-center mb-6 group-hover:bg-thalassa-navy group-hover:text-white transition-colors duration-300"
+          >
+            <svg
+              class="h-6 w-6"
+              fill="none"
+              viewBox="0 0 24 24"
+              stroke="currentColor"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="1.2"
+                d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"
+              />
+            </svg>
+          </div>
+          <h3 class="font-serif text-xl font-medium text-thalassa-navy mb-3">
+            Biblioteca Naútica
+          </h3>
+          <p class="text-thalassa-slate text-sm font-light leading-relaxed">
+            Un santuario del silencio con obras de literatura costera clásica,
+            diarios cartográficos históricos y un bar de té herbal.
+          </p>
+        </div>
+
+        <!-- Servicio 3 -->
+        <div
+          class="bg-white p-8 rounded-xl shadow-md hover:shadow-2xl transition-all duration-300 hover:-translate-y-1 group"
+        >
+          <div
+            class="h-12 w-12 rounded-lg bg-thalassa-ice text-thalassa-navy flex items-center justify-center mb-6 group-hover:bg-thalassa-navy group-hover:text-white transition-colors duration-300"
+          >
+            <svg
+              class="h-6 w-6"
+              fill="none"
+              viewBox="0 0 24 24"
+              stroke="currentColor"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="1.2"
+                d="M14.752 11.168l-3.197-2.132A1 1 0 0010 9.87v4.263a1 1 0 001.555.832l3.197-2.132a1 1 0 000-1.664z"
+              />
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="1.2"
+                d="M21 12a9 9 0 11-18 0 9 9 0 0118 0z"
+              />
+            </svg>
+          </div>
+          <h3 class="font-serif text-xl font-medium text-thalassa-navy mb-3">
+            Cine Privado en la Caleta
+          </h3>
+          <p class="text-thalassa-slate text-sm font-light leading-relaxed">
+            Proyecciones exclusivas al aire libre sobre las rocas con sonido de
+            auriculares de alta fidelidad y catering marino.
+          </p>
+        </div>
+
+        <!-- Servicio 4 -->
+        <div
+          class="bg-white p-8 rounded-xl shadow-md hover:shadow-2xl transition-all duration-300 hover:-translate-y-1 group"
+        >
+          <div
+            class="h-12 w-12 rounded-lg bg-thalassa-ice text-thalassa-navy flex items-center justify-center mb-6 group-hover:bg-luxury-navy group-hover:bg-thalassa-navy group-hover:text-white transition-colors duration-300"
+          >
+            <svg
+              class="h-6 w-6"
+              fill="none"
+              viewBox="0 0 24 24"
+              stroke="currentColor"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="1.2"
+                d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364-6.364l-.707.707M6.343 17.657l-.707.707m0-12.728l.707.707m12.728 12.728l.707-.707M21 12a9 9 0 11-18 0 9 9 0 0118 0z"
+              />
+            </svg>
+          </div>
+          <h3 class="font-serif text-xl font-medium text-thalassa-navy mb-3">
+            Pesca Artesanal & Chef
+          </h3>
+          <p class="text-thalassa-slate text-sm font-light leading-relaxed">
+            Acompañe a pescadores de la caleta y aprenda a preparar el pescado
+            del día con nuestro Chef Ejecutivo en clases de cocina privada.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Seccion Spa & Wellness (Colores e imágenes optimizados) -->
+    <section id="spa" class="spa-bg py-32 relative text-white">
+      <div class="absolute inset-0 bg-thalassa-navy/85"></div>
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+          <div class="space-y-6">
+            <span
+              class="text-thalassa-sand tracking-widest text-xs font-bold uppercase block"
+              >TERAPIA MARINA</span
+            >
+            <h2
+              class="font-serif text-4xl sm:text-5xl font-light leading-tight"
+            >
+              Sanación por el Mar: <br /><span
+                class="italic font-normal text-thalassa-sand"
+                >Talasoterapia</span
+              >
+            </h2>
+            <p class="text-gray-300 font-light leading-relaxed">
+              En nuestro spa de roca natural, el agua de mar se calienta a la
+              temperatura idónea del cuerpo humano para transferir
+              oligoelementos vitales de manera natural. Ponemos a su disposición
+              un circuito termal diseñado por expertos médicos e
+              hidro-kinesiólogos.
+            </p>
+            <div class="space-y-5 pt-4">
+              <div class="flex items-start space-x-4">
+                <div
+                  class="h-6 w-6 rounded-full bg-thalassa-sand/20 flex items-center justify-center text-thalassa-sand mt-1 flex-shrink-0"
+                >
+                  <i class="fa-solid fa-droplet text-xs"></i>
+                </div>
+                <div>
+                  <h4 class="font-bold text-base text-white">
+                    Baños de Vapor con Algas Costeras
+                  </h4>
+                  <p class="text-gray-400 text-sm font-light">
+                    Ayuda a desintoxicar las vías respiratorias y refrescar la
+                    epidermis con colágeno natural.
+                  </p>
+                </div>
+              </div>
+              <div class="flex items-start space-x-4">
+                <div
+                  class="h-6 w-6 rounded-full bg-thalassa-sand/20 flex items-center justify-center text-thalassa-sand mt-1 flex-shrink-0"
+                >
+                  <i class="fa-solid fa-wind text-xs"></i>
+                </div>
+                <div>
+                  <h4 class="font-bold text-base text-white">
+                    Tratamientos con Sales del Egeo
+                  </h4>
+                  <p class="text-gray-400 text-sm font-light">
+                    Exfoliación suave enriquecida con esencias de romero
+                    silvestre y salvia recolectadas a mano.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="relative">
+            <div
+              class="absolute -inset-1 rounded-2xl bg-gradient-to-r from-thalassa-sand to-thalassa-cobalt opacity-20 blur"
+            ></div>
+            <div
+              class="relative bg-thalassa-dark/80 rounded-xl p-8 border border-white/10"
+            >
+              <!-- Imagen no repetida -->
+              <img
+                src="picture/lounge.png"
+                alt="[Tratamiento de spa holístico en Thalassa]"
+                class="w-full h-72 object-cover rounded-lg mb-6 shadow-inner"
+              />
+              <div
+                class="flex flex-col sm:flex-row justify-between items-center gap-4"
+              >
+                <div>
+                  <p
+                    class="text-thalassa-sand text-xs font-bold uppercase tracking-wider"
+                  >
+                    SESIÓN EXCLUSIVA
+                  </p>
+                  <p class="text-sm text-gray-300 font-light mt-1">
+                    Todos nuestros huéspedes de la categoría Residencia cuentan
+                    con un circuito de relajación libre diario.
+                  </p>
+                </div>
+                <button
+                  onclick="openBookingModal('Servicio de Spa')"
+                  class="w-full sm:w-auto bg-thalassa-sand hover:bg-white text-thalassa-dark font-bold px-6 py-3.5 rounded-md text-xs tracking-widest transition-all duration-300 whitespace-nowrap"
+                >
+                  RESERVAR SPA
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Galería Dinámica (Totalmente libre de imágenes duplicadas) -->
+    <section id="galeria" class="py-28 bg-white">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-2xl mx-auto mb-16">
+          <span
+            class="text-thalassa-sand tracking-widest text-xs font-bold uppercase block mb-3"
+            >RECORRIDO VISUAL</span
+          >
+          <h2
+            class="font-serif text-3xl sm:text-4xl md:text-5xl font-light text-thalassa-navy mb-4"
+          >
+            La Belleza del Refugio
+          </h2>
+          <div class="h-[1px] w-16 bg-thalassa-sand mx-auto mb-6"></div>
+          <p class="text-thalassa-slate font-light">
+            Una colección de destellos del estilo de vida pausado en Thalassa.
+          </p>
+        </div>
+
+        <!-- Filtros de Galería -->
+        <div class="flex flex-wrap justify-center gap-2 mb-12">
+          <button
+            onclick="filterGallery('todos')"
+            class="gallery-filter-btn px-6 py-2.5 rounded-md text-xs font-semibold uppercase tracking-wider bg-thalassa-navy text-white transition-all duration-300"
+            data-filter="todos"
+          >
+            Todos
+          </button>
+          <button
+            onclick="filterGallery('exterior')"
+            class="gallery-filter-btn px-6 py-2.5 rounded-md text-xs font-semibold uppercase tracking-wider bg-thalassa-ice text-thalassa-slate hover:bg-thalassa-navy hover:text-white transition-all duration-300"
+            data-filter="exterior"
+          >
+            Entornos
+          </button>
+          <button
+            onclick="filterGallery('habitacion')"
+            class="gallery-filter-btn px-6 py-2.5 rounded-md text-xs font-semibold uppercase tracking-wider bg-thalassa-ice text-thalassa-slate hover:bg-thalassa-navy hover:text-white transition-all duration-300"
+            data-filter="habitacion"
+          >
+            Interiores
+          </button>
+          <button
+            onclick="filterGallery('spa-gal')"
+            class="gallery-filter-btn px-6 py-2.5 rounded-md text-xs font-semibold uppercase tracking-wider bg-thalassa-ice text-thalassa-slate hover:bg-thalassa-navy hover:text-white transition-all duration-300"
+            data-filter="spa-gal"
+          >
+            Técnicas Spa
+          </button>
+        </div>
+
+        <!-- Cuadrícula de Imágenes de Alta Calidad sin repetir -->
+        <div
+          class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6"
+          id="gallery-grid"
+        >
+          <!-- Imagen 1 -->
+          <div
+            class="gallery-item exterior relative overflow-hidden rounded-xl group cursor-pointer aspect-[4/3] shadow-md hover:shadow-2xl transition-all duration-500"
+          >
+            <img
+              src="picture/architecture.png"
+              alt="[Fachada mediterránea de Thalassa bañada por el sol]"
+              class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"
+            />
+            <div
+              class="absolute inset-0 bg-gradient-to-t from-thalassa-dark via-transparent to-transparent opacity-0 group-hover:opacity-90 transition-opacity duration-300 flex items-end p-6"
+            >
+              <div>
+                <span
+                  class="text-thalassa-sand text-xs font-semibold tracking-widest uppercase"
+                  >Entornos</span
+                >
+                <h4 class="text-white font-serif text-lg font-light mt-1">
+                  Nuestra Arquitectura Costera
+                </h4>
+              </div>
+            </div>
+          </div>
+
+          <!-- Imagen 2 -->
+          <div
+            class="gallery-item habitacion relative overflow-hidden rounded-xl group cursor-pointer aspect-[4/3] shadow-md hover:shadow-2xl transition-all duration-500"
+          >
+            <img
+              src="picture/room_luxury.png"
+              alt="[Suite residencial mediterránea con sábanas de lino azul]"
+              class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"
+            />
+            <div
+              class="absolute inset-0 bg-gradient-to-t from-thalassa-dark via-transparent to-transparent opacity-0 group-hover:opacity-90 transition-opacity duration-300 flex items-end p-6"
+            >
+              <div>
+                <span
+                  class="text-thalassa-sand text-xs font-semibold tracking-widest uppercase"
+                  >Interiores</span
+                >
+                <h4 class="text-white font-serif text-lg font-light mt-1">
+                  El Lino de las Camas King
+                </h4>
+              </div>
+            </div>
+          </div>
+
+          <!-- Imagen 3 -->
+          <div
+            class="gallery-item spa-gal relative overflow-hidden rounded-xl group cursor-pointer aspect-[4/3] shadow-md hover:shadow-2xl transition-all duration-500"
+          >
+            <img
+              src="picture/pool.png"
+              alt="[Baño de vapor con azulejos azules y mármol claro]"
+              class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"
+            />
+            <div
+              class="absolute inset-0 bg-gradient-to-t from-thalassa-dark via-transparent to-transparent opacity-0 group-hover:opacity-90 transition-opacity duration-300 flex items-end p-6"
+            >
+              <div>
+                <span
+                  class="text-thalassa-sand text-xs font-semibold tracking-widest uppercase"
+                  >Técnicas Spa</span
+                >
+                <h4 class="text-white font-serif text-lg font-light mt-1">
+                  Circuito Sauna finlandesa
+                </h4>
+              </div>
+            </div>
+          </div>
+
+          <!-- Imagen 4 -->
+          <div
+            class="gallery-item exterior relative overflow-hidden rounded-xl group cursor-pointer aspect-[4/3] shadow-md hover:shadow-2xl transition-all duration-500"
+          >
+            <img
+              src="picture/lounge.png"
+              alt="[El gran lobby abierto de Thalassa iluminado por linternas doradas]"
+              class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"
+            />
+            <div
+              class="absolute inset-0 bg-gradient-to-t from-thalassa-dark via-transparent to-transparent opacity-0 group-hover:opacity-90 transition-opacity duration-300 flex items-end p-6"
+            >
+              <div>
+                <span
+                  class="text-thalassa-sand text-xs font-semibold tracking-widest uppercase"
+                  >Entornos</span
+                >
+                <h4 class="text-white font-serif text-lg font-light mt-1">
+                  Lobby frente a la Caleta
+                </h4>
+              </div>
+            </div>
+          </div>
+
+          <!-- Imagen 5 -->
+          <div
+            class="gallery-item habitacion relative overflow-hidden rounded-xl group cursor-pointer aspect-[4/3] shadow-md hover:shadow-2xl transition-all duration-500"
+          >
+            <img
+              src="picture/suite_presidential.png"
+              alt="[Bañera exenta junto a ventana arqueada con vista al océano]"
+              class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"
+            />
+            <div
+              class="absolute inset-0 bg-gradient-to-t from-thalassa-dark via-transparent to-transparent opacity-0 group-hover:opacity-90 transition-opacity duration-300 flex items-end p-6"
+            >
+              <div>
+                <span
+                  class="text-thalassa-sand text-xs font-semibold tracking-widest uppercase"
+                  >Interiores</span
+                >
+                <h4 class="text-white font-serif text-lg font-light mt-1">
+                  Baño Deluxe Privado
+                </h4>
+              </div>
+            </div>
+          </div>
+
+          <!-- Imagen 6 -->
+          <div
+            class="gallery-item spa-gal relative overflow-hidden rounded-xl group cursor-pointer aspect-[4/3] shadow-md hover:shadow-2xl transition-all duration-500"
+          >
+            <img
+              src="picture/lounge.png"
+              alt="[Terapia de agua y masaje corporal relajante en Thalassa]"
+              class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"
+            />
+            <div
+              class="absolute inset-0 bg-gradient-to-t from-thalassa-dark via-transparent to-transparent opacity-0 group-hover:opacity-90 transition-opacity duration-300 flex items-end p-6"
+            >
+              <div>
+                <span
+                  class="text-thalassa-sand text-xs font-semibold tracking-widest uppercase"
+                  >Técnicas Spa</span
+                >
+                <h4 class="text-white font-serif text-lg font-light mt-1">
+                  Terapia Termal Regeneradora
+                </h4>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonios de Huéspedes con Carrusel Interactivo (Nueva Funcionalidad) -->
+    <section class="py-28 bg-thalassa-dark text-white relative overflow-hidden">
+      <div
+        class="absolute inset-0 bg-[radial-gradient(circle_at_top_right,rgba(197,155,39,0.06),transparent_40%)]"
+      ></div>
+      <div
+        class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 text-center"
+      >
+        <span
+          class="text-thalassa-sand tracking-widest text-xs font-bold uppercase block mb-3"
+          >HISTORIAS REALES</span
+        >
+        <h2 class="font-serif text-3xl sm:text-4xl font-light mb-12">
+          Huéspedes del Santuario
+        </h2>
+
+        <!-- Carrusel Contenedor -->
+        <div class="relative min-h-[250px] flex items-center justify-center">
+          <!-- Testimonio 1 -->
+          <div
+            id="testimonial-0"
+            class="testimonial-slide transition-all duration-500 transform opacity-100 scale-100 space-y-6"
+          >
+            <p
+              class="text-lg sm:text-xl font-light italic leading-relaxed text-gray-200"
+            >
+              "Encontrar Thalassa fue como recuperar el aliento. El silencio
+              absoluto en las villas sobre el agua y la amabilidad silente del
+              personal hacen de este hotel el mejor refugio mediterráneo de mi
+              vida."
+            </p>
+            <div>
+              <h4
+                class="font-bold text-sm tracking-widest text-white uppercase"
+              >
+                Clarissa De la Fontaine
+              </h4>
+              <p class="text-xs text-thalassa-sand mt-1">
+                París, Francia — Estancia en Master Suite
+              </p>
+            </div>
+          </div>
+
+          <!-- Testimonio 2 (Oculto inicialmente) -->
+          <div
+            id="testimonial-1"
+            class="testimonial-slide transition-all duration-500 transform opacity-0 scale-95 absolute inset-y-0 flex flex-col justify-center space-y-6 pointer-events-none"
+          >
+            <p
+              class="text-lg sm:text-xl font-light italic leading-relaxed text-gray-200"
+            >
+              "La talasoterapia con agua marina calentada curó mi cansancio
+              crónico en solo tres días. La gastronomía es de una pureza
+              increíble. Una obra maestra del minimalismo de lujo."
+            </p>
+            <div>
+              <h4
+                class="font-bold text-sm tracking-widest text-white uppercase"
+              >
+                Dr. Henrik Vestergaard
+              </h4>
+              <p class="text-xs text-thalassa-sand mt-1">
+                Copenhague, Dinamarca — Estancia en Overwater Villa
+              </p>
+            </div>
+          </div>
+
+          <!-- Testimonio 3 (Oculto inicialmente) -->
+          <div
+            id="testimonial-2"
+            class="testimonial-slide transition-all duration-500 transform opacity-0 scale-95 absolute inset-y-0 flex flex-col justify-center space-y-6 pointer-events-none"
+          >
+            <p
+              class="text-lg sm:text-xl font-light italic leading-relaxed text-gray-200"
+            >
+              "Despertar y ver cómo el mar se une con la piscina exterior es una
+              experiencia que las fotos no logran capturar. El servicio es
+              personalizado, discreto e inmejorable."
+            </p>
+            <div>
+              <h4
+                class="font-bold text-sm tracking-widest text-white uppercase"
+              >
+                Sofía & Mateo Rossi
+              </h4>
+              <p class="text-xs text-thalassa-sand mt-1">
+                Milán, Italia — Estancia en Azure Suite
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Controles de Carrusel -->
+        <div class="flex items-center justify-center space-x-4 mt-8">
+          <button
+            onclick="prevTestimonial()"
+            class="h-10 w-10 rounded-full border border-white/20 hover:border-thalassa-sand flex items-center justify-center text-white hover:text-thalassa-sand transition-colors focus:outline-none"
+            aria-label="Anterior"
+          >
+            <i class="fa-solid fa-chevron-left text-xs"></i>
+          </button>
+          <span
+            class="text-xs tracking-widest text-gray-400 font-bold"
+            id="carousel-indicator"
+            >1 / 3</span
+          >
+          <button
+            onclick="nextTestimonial()"
+            class="h-10 w-10 rounded-full border border-white/20 hover:border-thalassa-sand flex items-center justify-center text-white hover:text-thalassa-sand transition-colors focus:outline-none"
+            aria-label="Siguiente"
+          >
+            <i class="fa-solid fa-chevron-right text-xs"></i>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Formulario de Contacto (Ajustado con un look mucho más limpio) -->
+    <section id="contacto" class="py-28 px-4 max-w-7xl mx-auto">
+      <div
+        class="bg-white rounded-2xl shadow-xl overflow-hidden border border-gray-100"
+      >
+        <div class="grid grid-cols-1 lg:grid-cols-12">
+          <!-- Información de contacto -->
+          <div
+            class="lg:col-span-5 bg-thalassa-navy text-white p-12 flex flex-col justify-between relative overflow-hidden"
+          >
+            <div
+              class="absolute inset-0 bg-[radial-gradient(circle_at_bottom_left,rgba(197,155,39,0.05),transparent_50%)]"
+            ></div>
+            <div class="relative z-10 space-y-12">
+              <div>
+                <span
+                  class="text-thalassa-sand tracking-widest text-xs font-bold uppercase block mb-3"
+                  >PLANIFIQUE SU LLEGADA</span
+                >
+                <h3 class="font-serif text-3xl sm:text-4xl font-light">
+                  Contáctenos
+                </h3>
+                <p
+                  class="text-gray-400 font-light text-sm mt-3 leading-relaxed"
+                >
+                  ¿Desea organizar un transfer privado en yate, un requerimiento
+                  dietético especial o masajes de bienvenida? Cuéntenos.
+                </p>
+              </div>
+
+              <div class="space-y-6">
+                <div class="flex items-start space-x-4">
+                  <i
+                    class="fa-solid fa-location-dot text-thalassa-sand mt-1 w-5 text-center text-sm"
+                  ></i>
+                  <span class="text-gray-300 text-sm font-light leading-relaxed"
+                    >Bahía Azul de Thalassa, Costa de las Sirenas, CP
+                    03250</span
+                  >
+                </div>
+                <div class="flex items-start space-x-4">
+                  <i
+                    class="fa-solid fa-phone text-thalassa-sand mt-1 w-5 text-center text-sm"
+                  ></i>
+                  <span class="text-gray-300 text-sm font-light"
+                    >+34 960 123 456 / +34 960 123 457</span
+                  >
+                </div>
+                <div class="flex items-start space-x-4">
+                  <i
+                    class="fa-solid fa-envelope text-thalassa-sand mt-1 w-5 text-center text-sm"
+                  ></i>
+                  <span class="text-gray-300 text-sm font-light"
+                    >experiencias@thalassahotel.com</span
+                  >
+                </div>
+              </div>
+            </div>
+
+            <div
+              class="relative z-10 mt-12 pt-8 border-t border-white/10 flex space-x-4"
+            >
+              <a
+                href="#"
+                class="h-10 w-10 rounded-full border border-white/20 flex items-center justify-center text-white hover:bg-thalassa-sand hover:text-thalassa-dark hover:border-thalassa-sand transition-all duration-300"
+                aria-label="Facebook"
+                ><i class="fa-brands fa-facebook-f text-xs"></i
+              ></a>
+              <a
+                href="#"
+                class="h-10 w-10 rounded-full border border-white/20 flex items-center justify-center text-white hover:bg-thalassa-sand hover:text-thalassa-dark hover:border-thalassa-sand transition-all duration-300"
+                aria-label="Instagram"
+                ><i class="fa-brands fa-instagram text-xs"></i
+              ></a>
+              <a
+                href="#"
+                class="h-10 w-10 rounded-full border border-white/20 flex items-center justify-center text-white hover:bg-thalassa-sand hover:text-thalassa-dark hover:border-thalassa-sand transition-all duration-300"
+                aria-label="Tripadvisor"
+                ><i class="fa-brands fa-tripadvisor text-xs"></i
+              ></a>
+            </div>
+          </div>
+
+          <!-- Formulario -->
+          <div class="lg:col-span-7 p-12">
+            <form onsubmit="handleContactSubmit(event)" class="space-y-6">
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+                <div>
+                  <label
+                    class="block text-xs font-bold uppercase tracking-wider text-thalassa-navy/60 mb-2"
+                    >Su Nombre</label
+                  >
+                  <input
+                    type="text"
+                    required
+                    class="w-full bg-thalassa-ice border border-gray-200 rounded-md p-3.5 text-sm focus:outline-none focus:border-thalassa-sand text-thalassa-navy"
+                  />
+                </div>
+                <div>
+                  <label
+                    class="block text-xs font-bold uppercase tracking-wider text-thalassa-navy/60 mb-2"
+                    >Correo Electrónico</label
+                  >
+                  <input
+                    type="email"
+                    required
+                    class="w-full bg-thalassa-ice border border-gray-200 rounded-md p-3.5 text-sm focus:outline-none focus:border-thalassa-sand text-thalassa-navy"
+                  />
+                </div>
+              </div>
+
+              <div>
+                <label
+                  class="block text-xs font-bold uppercase tracking-wider text-thalassa-navy/60 mb-2"
+                  >¿Cómo podemos asistirle?</label
+                >
+                <input
+                  type="text"
+                  required
+                  class="w-full bg-thalassa-ice border border-gray-200 rounded-md p-3.5 text-sm focus:outline-none focus:border-thalassa-sand text-thalassa-navy"
+                  placeholder="Ej. Solicitud de transporte privado / Tratamiento de bienvenida"
+                />
+              </div>
+
+              <div>
+                <label
+                  class="block text-xs font-bold uppercase tracking-wider text-thalassa-navy/60 mb-2"
+                  >Detalles Adicionales</label
+                >
+                <textarea
+                  rows="4"
+                  required
+                  class="w-full bg-thalassa-ice border border-gray-200 rounded-md p-3.5 text-sm focus:outline-none focus:border-thalassa-sand text-thalassa-navy"
+                  placeholder="Escriba aquí los detalles de su estadía de ensueño..."
+                ></textarea>
+              </div>
+
+              <div>
+                <button
+                  type="submit"
+                  class="bg-thalassa-navy hover:bg-thalassa-sand text-white hover:text-thalassa-dark font-bold px-8 py-4 rounded-md text-xs tracking-widest transition-all duration-300 uppercase"
+                >
+                  ENVIAR SOLICITUD
+                </button>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer
+      class="bg-thalassa-dark text-gray-400 py-16 border-t border-white/5"
+    >
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 md:grid-cols-4 gap-12 mb-12">
+          <!-- Columna 1: Info -->
+          <div class="space-y-4">
+            <div class="flex items-center space-x-2">
+              <svg
+                class="h-8 w-8 text-thalassa-sand"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.25"
+              >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  d="M2.25 12c0-5.385 4.365-9.75 9.75-9.75s9.75 4.365 9.75 9.75-4.365 9.75-9.75 9.75S2.25 17.385 2.25 12zm14.024-.997a4.962 4.962 0 01.018.847c0 2.502-1.921 4.53-4.29 4.53s-4.29-2.028-4.29-4.53c0-.286.025-.567.072-.84m8.49 0a3.39 3.39 0 00-.785-.165m-.018-.847c0-1.85-1.554-3.35-3.473-3.35s-3.473 1.5-3.473 3.35c0 .285.034.562.1.826m6.74-.826a3.39 3.39 0 01-.1.826"
+                />
+              </svg>
+              <span
+                class="font-serif text-xl font-bold tracking-widest text-white"
+                >THALASSA</span
+              >
+            </div>
+            <p class="text-sm font-light leading-relaxed">
+              Un nuevo concepto de lujo silencioso concebido bajo los principios
+              de la talasoterapia y la desconexión mental costera.
+            </p>
+          </div>
+
+          <!-- Columna 2: Enlaces -->
+          <div>
+            <h4 class="font-serif text-white font-medium text-base mb-4">
+              Navegar
+            </h4>
+            <ul class="space-y-2 text-sm font-light">
+              <li>
+                <a
+                  href="#inicio"
+                  class="hover:text-thalassa-sand transition-colors"
+                  >Inicio</a
+                >
+              </li>
+              <li>
+                <a
+                  href="#filosofia"
+                  class="hover:text-thalassa-sand transition-colors"
+                  >Filosofía</a
+                >
+              </li>
+              <li>
+                <a
+                  href="#habitaciones"
+                  class="hover:text-thalassa-sand transition-colors"
+                  >Suites y Villas</a
+                >
+              </li>
+              <li>
+                <a
+                  href="#spa"
+                  class="hover:text-thalassa-sand transition-colors"
+                  >Tratamientos Spa</a
+                >
+              </li>
+            </ul>
+          </div>
+
+          <!-- Columna 3: Información Legal -->
+          <div>
+            <h4 class="font-serif text-white font-medium text-base mb-4">
+              Políticas
+            </h4>
+            <ul class="space-y-2 text-sm font-light">
+              <li>
+                <a href="#" class="hover:text-thalassa-sand transition-colors"
+                  >Privacidad de Huéspedes</a
+                >
+              </li>
+              <li>
+                <a href="#" class="hover:text-thalassa-sand transition-colors"
+                  >Términos de Reservación</a
+                >
+              </li>
+              <li>
+                <a href="#" class="hover:text-thalassa-sand transition-colors"
+                  >Derechos de Admisión</a
+                >
+              </li>
+            </ul>
+          </div>
+
+          <!-- Columna 4: Newsletter -->
+          <div class="space-y-4">
+            <h4 class="font-serif text-white font-medium text-base mb-4">
+              La Logia de Thalassa
+            </h4>
+            <p class="text-xs font-light leading-relaxed">
+              Suscríbase para acceder a aperturas prioritarias de reservaciones
+              en temporada alta.
+            </p>
+            <form onsubmit="handleNewsletterSubmit(event)" class="flex">
+              <input
+                type="email"
+                placeholder="Su email"
+                required
+                class="bg-white/10 border border-white/10 rounded-l-md p-2.5 text-sm focus:outline-none focus:border-thalassa-sand flex-grow text-white"
+              />
+              <button
+                type="submit"
+                class="bg-thalassa-sand hover:bg-white text-thalassa-dark font-bold px-4 rounded-r-md text-xs tracking-widest uppercase transition-all"
+              >
+                Unirse
+              </button>
+            </form>
+          </div>
+        </div>
+
+        <!-- Copyright -->
+        <div
+          class="pt-8 border-t border-white/5 text-center text-xs font-light flex flex-col sm:flex-row justify-between items-center gap-4"
+        >
+          <p>
+            &copy; 2026 Thalassa Luxury Boutique Hotel & Spa. Reservados todos
+            los derechos.
+          </p>
+          <p class="text-gray-500">Inspiración Azul y Confort Sublime.</p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- MODAL DE RESERVA CON CALCULADORA DE PRECIO DINDÁMICA (Nueva Funcionalidad Avanzada) -->
+    <div
+      id="booking-modal"
+      class="fixed inset-0 z-50 overflow-y-auto hidden"
+      aria-labelledby="modal-title"
+      role="dialog"
+      aria-modal="true"
+    >
+      <div
+        class="flex items-end justify-center min-h-screen pt-4 px-4 pb-20 text-center sm:block sm:p-0"
+      >
+        <!-- Overlay -->
+        <div
+          class="fixed inset-0 bg-thalassa-dark/80 backdrop-blur-sm transition-opacity"
+          aria-hidden="true"
+          onclick="closeBookingModal()"
+        ></div>
+
+        <span
+          class="hidden sm:inline-block sm:align-middle sm:h-screen"
+          aria-hidden="true"
+          >&#8203;</span
+        >
+
+        <!-- Contenido -->
+        <div
+          class="inline-block align-bottom bg-white rounded-2xl text-left overflow-hidden shadow-2xl transform transition-all sm:my-8 sm:align-middle sm:max-w-xl sm:w-full border border-gray-100"
+        >
+          <div
+            class="bg-thalassa-navy px-6 py-5 flex justify-between items-center text-white"
+          >
+            <div class="flex items-center space-x-2">
+              <svg
+                class="h-6 w-6 text-thalassa-sand"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.5"
+              >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  d="M12 21a9.004 9.004 0 008.716-6.747M12 21a9.004 9.004 0 01-8.716-6.747M12 21c2.485 0 4.5-4.03 4.5-9S14.485 3 12 3m0 18c-2.485 0-4.5-4.03-4.5-9S9.515 3 12 3m0 0a8.997 8.997 0 017.843 4.582M12 3a8.997 8.997 0 00-7.843 4.582"
+                />
+              </svg>
+              <h3 class="font-serif text-lg font-bold tracking-wider">
+                COTIZADOR DE ESTANCIA
+              </h3>
+            </div>
+            <button
+              onclick="closeBookingModal()"
+              class="text-white/60 hover:text-white focus:outline-none p-1"
+            >
+              <svg
+                class="h-6 w-6"
+                fill="none"
+                viewBox="0 0 24 24"
+                stroke="currentColor"
+              >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  d="M6 18L18 6M6 6l12 12"
+                />
+              </svg>
+            </button>
+          </div>
+
+          <form
+            id="booking-form"
+            onsubmit="submitBooking(event)"
+            class="p-6 sm:p-8 space-y-4"
+          >
+            <div>
+              <label
+                class="block text-xs font-bold uppercase tracking-wider text-thalassa-navy/60 mb-2"
+                >Seleccione Suite</label
+              >
+              <select
+                id="modal-suite-select"
+                onchange="calculateRealTimePrice()"
+                class="w-full bg-thalassa-ice border border-gray-200 rounded-md p-3 text-sm focus:outline-none focus:border-thalassa-sand text-thalassa-navy"
+              >
+                <option value="Deluxe Superior" data-price="190">
+                  Azure Suite Standard ($190/Noche)
+                </option>
+                <option value="Grand Suite Real" data-price="310">
+                  Thalassa Master Suite ($310/Noche)
+                </option>
+                <option value="Villa Imperial" data-price="490">
+                  Ocean Overwater Villa ($490/Noche)
+                </option>
+                <option value="Servicio de Spa" data-price="95">
+                  Tratamiento Talasoterapia Spa ($95/Sesión)
+                </option>
+              </select>
+            </div>
+
+            <div class="grid grid-cols-2 gap-4">
+              <div>
+                <label
+                  class="block text-xs font-bold uppercase tracking-wider text-thalassa-navy/60 mb-2"
+                  >Entrada</label
+                >
+                <input
+                  id="modal-date-in"
+                  type="date"
+                  required
+                  onchange="calculateRealTimePrice()"
+                  class="w-full bg-thalassa-ice border border-gray-200 rounded-md p-3 text-sm focus:outline-none focus:border-thalassa-sand text-thalassa-navy"
+                />
+              </div>
+              <div>
+                <label
+                  class="block text-xs font-bold uppercase tracking-wider text-thalassa-navy/60 mb-2"
+                  >Salida</label
+                >
+                <input
+                  id="modal-date-out"
+                  type="date"
+                  required
+                  onchange="calculateRealTimePrice()"
+                  class="w-full bg-thalassa-ice border border-gray-200 rounded-md p-3 text-sm focus:outline-none focus:border-thalassa-sand text-thalassa-navy"
+                />
+              </div>
+            </div>
+
+            <div class="grid grid-cols-2 gap-4">
+              <div>
+                <label
+                  class="block text-xs font-bold uppercase tracking-wider text-thalassa-navy/60 mb-2"
+                  >Huéspedes</label
+                >
+                <select
+                  id="modal-guests"
+                  onchange="calculateRealTimePrice()"
+                  class="w-full bg-thalassa-ice border border-gray-200 rounded-md p-3 text-sm focus:outline-none focus:border-thalassa-sand text-thalassa-navy"
+                >
+                  <option value="1">1 Persona</option>
+                  <option value="2" selected>2 Personas</option>
+                  <option value="3">3 Personas</option>
+                  <option value="4">4 Personas</option>
+                </select>
+              </div>
+              <!-- Descuento o Código Promo Ficticio -->
+              <div>
+                <label
+                  class="block text-xs font-bold uppercase tracking-wider text-thalassa-navy/60 mb-2"
+                  >Código Descuento</label
+                >
+                <input
+                  id="modal-promo"
+                  type="text"
+                  oninput="calculateRealTimePrice()"
+                  placeholder="BLUESTAY"
+                  class="w-full bg-thalassa-ice border border-gray-200 rounded-md p-3 text-sm focus:outline-none focus:border-thalassa-sand text-thalassa-navy uppercase"
+                />
+              </div>
+            </div>
+
+            <!-- Panel de Desglose de Precios Dinámico -->
+            <div
+              class="bg-thalassa-ice rounded-xl p-4 border border-blue-100/50 space-y-2"
+            >
+              <div class="flex justify-between text-xs text-thalassa-slate">
+                <span>Precio base por unidad:</span>
+                <span id="calc-base-price">$0.00</span>
+              </div>
+              <div class="flex justify-between text-xs text-thalassa-slate">
+                <span>Noches totales calculadas:</span>
+                <span id="calc-nights">0 noches</span>
+              </div>
+              <div class="flex justify-between text-xs text-thalassa-slate">
+                <span>Descuento aplicado (Código: BLUESTAY -10%):</span>
+                <span id="calc-discount" class="text-emerald-600">-$0.00</span>
+              </div>
+              <div
+                class="flex justify-between text-sm font-bold text-thalassa-navy border-t border-gray-200 pt-2 mt-2"
+              >
+                <span>TOTAL ESTIMADO:</span>
+                <span id="calc-grand-total" class="text-thalassa-sand text-base"
+                  >$0.00</span
+                >
+              </div>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <div>
+                <label
+                  class="block text-xs font-bold uppercase tracking-wider text-thalassa-navy/60 mb-2"
+                  >Nombre Completo</label
+                >
+                <input
+                  type="text"
+                  required
+                  class="w-full bg-thalassa-ice border border-gray-200 rounded-md p-3 text-sm focus:outline-none focus:border-thalassa-sand text-thalassa-navy"
+                />
+              </div>
+              <div>
+                <label
+                  class="block text-xs font-bold uppercase tracking-wider text-thalassa-navy/60 mb-2"
+                  >Email de Contacto</label
+                >
+                <input
+                  type="email"
+                  required
+                  class="w-full bg-thalassa-ice border border-gray-200 rounded-md p-3 text-sm focus:outline-none focus:border-thalassa-sand text-thalassa-navy"
+                />
+              </div>
+            </div>
+
+            <div class="pt-2">
+              <button
+                type="submit"
+                class="w-full bg-thalassa-navy hover:bg-thalassa-sand text-white hover:text-thalassa-dark font-bold py-3.5 px-4 rounded-md text-xs tracking-widest uppercase transition-colors duration-300 shadow-lg"
+              >
+                Confirmar Reservación de Lujo
+              </button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+
+    <!-- CHAT BOT DE CONSERJERÍA AUTOMATIZADO (Nueva Funcionalidad Interactiva) -->
+    <div class="fixed bottom-6 right-6 z-40 flex flex-col items-end">
+      <!-- Burbuja de Chat -->
+      <button
+        onclick="toggleChatWindow()"
+        id="chat-bubble"
+        class="h-14 w-14 rounded-full bg-thalassa-navy hover:bg-thalassa-sand text-white hover:text-thalassa-dark shadow-2xl flex items-center justify-center transition-all duration-300 focus:outline-none group"
+      >
+        <i
+          class="fa-solid fa-comments text-xl group-hover:scale-110 transition-transform"
+        ></i>
+        <span
+          class="absolute top-0 right-0 h-3 w-3 rounded-full bg-emerald-500 border-2 border-white"
+        ></span>
+      </button>
+
+      <!-- Ventana de Chat (Oculta por defecto) -->
+      <div
+        id="chat-window"
+        class="hidden w-80 sm:w-96 bg-white rounded-2xl shadow-2xl border border-gray-100 flex-col overflow-hidden mb-4 transition-all duration-300 transform scale-95 origin-bottom-right"
+      >
+        <!-- Header Chat -->
+        <div
+          class="bg-thalassa-navy p-4 flex justify-between items-center text-white"
+        >
+          <div class="flex items-center space-x-3">
+            <div class="relative">
+              <div
+                class="h-10 w-10 rounded-full bg-white/10 flex items-center justify-center text-thalassa-sand"
+              >
+                <i class="fa-solid fa-compass-drafting"></i>
+              </div>
+              <span
+                class="absolute bottom-0 right-0 h-2.5 w-2.5 rounded-full bg-emerald-500 border-2 border-thalassa-navy"
+              ></span>
+            </div>
+            <div>
+              <h4 class="font-serif text-sm font-semibold tracking-wider">
+                Conserjería Thalassa
+              </h4>
+              <p class="text-[10px] text-gray-400">Asistente en vivo virtual</p>
+            </div>
+          </div>
+          <button
+            onclick="toggleChatWindow()"
+            class="text-white/60 hover:text-white focus:outline-none"
+          >
+            <i class="fa-solid fa-chevron-down text-sm"></i>
+          </button>
+        </div>
+
+        <!-- Contenido de Mensajes -->
+        <div
+          id="chat-messages"
+          class="p-4 h-64 overflow-y-auto space-y-4 bg-thalassa-ice text-xs"
+        >
+          <!-- Bienvenida -->
+          <div class="flex items-start space-x-2">
+            <div
+              class="h-6 w-6 rounded-full bg-thalassa-navy text-white flex items-center justify-center text-[10px] font-bold"
+            >
+              TH
+            </div>
+            <div
+              class="bg-white p-3 rounded-r-lg rounded-bl-lg shadow-sm max-w-[80%] text-thalassa-navy leading-relaxed"
+            >
+              ¡Bienvenido a Thalassa Luxury Resort! Soy su conserje inteligente.
+              ¿En qué puedo asistirle hoy para diseñar su estancia perfecta?
+            </div>
+          </div>
+        </div>
+
+        <!-- Sugerencias Rápidas para hacer click -->
+        <div
+          class="p-2 bg-gray-50 border-t border-gray-100 flex flex-wrap gap-1.5 justify-center"
+        >
+          <button
+            onclick="sendQuickMessage('¿Qué incluye el acceso al Spa?')"
+            class="bg-white hover:bg-thalassa-navy hover:text-white text-thalassa-slate px-2.5 py-1.5 rounded-full border border-gray-200 text-[10px] transition-colors"
+          >
+            ¿Acceso al Spa?
+          </button>
+          <button
+            onclick="sendQuickMessage('¿Tienen yates privados?')"
+            class="bg-white hover:bg-thalassa-navy hover:text-white text-thalassa-slate px-2.5 py-1.5 rounded-full border border-gray-200 text-[10px] transition-colors"
+          >
+            ¿Yates Privados?
+          </button>
+          <button
+            onclick="sendQuickMessage('¿Cómo puedo reservar transporte?')"
+            class="bg-white hover:bg-thalassa-navy hover:text-white text-thalassa-slate px-2.5 py-1.5 rounded-full border border-gray-200 text-[10px] transition-colors"
+          >
+            Transportación
+          </button>
+        </div>
+
+        <!-- Input del Chat -->
+        <form
+          onsubmit="handleChatSubmitMessage(event)"
+          class="p-3 border-t border-gray-100 flex items-center bg-white"
+        >
+          <input
+            id="chat-input"
+            type="text"
+            placeholder="Escriba un mensaje..."
+            class="flex-grow p-2.5 bg-thalassa-ice text-xs rounded-l-md focus:outline-none text-thalassa-navy"
+          />
+          <button
+            type="submit"
+            class="bg-thalassa-navy text-white px-4 py-2.5 rounded-r-md hover:bg-thalassa-sand hover:text-thalassa-dark transition-colors"
+          >
+            <i class="fa-solid fa-paper-plane text-xs"></i>
+          </button>
+        </form>
+      </div>
+    </div>
+
+    <!-- Banner de notificación dinámico -->
+    <div
+      id="notification-banner"
+      class="fixed bottom-5 right-5 z-50 transform translate-y-24 opacity-0 transition-all duration-500 max-w-sm w-full bg-thalassa-navy border-l-4 border-thalassa-sand text-white p-4 rounded-lg shadow-2xl flex items-start space-x-3"
+    >
+      <div class="text-thalassa-sand mt-0.5">
+        <i class="fa-solid fa-circle-check text-lg"></i>
+      </div>
+      <div class="flex-grow">
+        <h4 class="font-bold text-sm" id="notif-title">Operación Exitosa</h4>
+        <p class="text-xs text-gray-300 mt-1 font-light" id="notif-desc">
+          Tu reserva ha sido procesada de manera correcta.
+        </p>
+      </div>
+      <button
+        onclick="hideNotification()"
+        class="text-gray-400 hover:text-white"
+      >
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+    </div>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+  </body>
+</html>
